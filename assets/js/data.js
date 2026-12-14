@@ -116,8 +116,8 @@ window.BMD_DATA = {
       badgeZh: "AI 與數位行銷",
       titleEn: "Future-Ready Digital & GEO Skills",
       titleZh: "數位應用與 GEO 搜尋思維",
-      textEn: "Students build real GitHub websites, explore text mining, database management, and AI-assisted business analytics.",
-      textZh: "學生實作 GitHub 網站、資料庫程式設計、文字探勘與 AI 輔助商業分析，接軌智慧商務趨勢。"
+      textEn: "Students build real meaningful connections with people, database management, and AI-assisted business analytics.",
+      textZh: "學生與他人建立真實且有意義的連結、學習實作資料庫程式設計、AI 輔助商業分析，接軌智慧商務趨勢。"
     },
     {
       id: "sustainability",
