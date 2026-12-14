@@ -189,24 +189,27 @@ h1, h2, h3, h4 {
 }
 
 .brand-mark {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
-  background: var(--sage-primary);
-  color: #ffffff;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--sage-primary);
   display: grid;
   place-items: center;
   font-family: var(--font-serif);
   font-weight: 700;
   font-size: 1.1rem;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .brand-mark img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  background: #fff;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  background: transparent;
 }
 
 .brand-text {
@@ -838,4 +841,4 @@ th {
   .grid-4 {
     grid-template-columns: 1fr;
   }
-}
+}}
